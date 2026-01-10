@@ -7,17 +7,17 @@ class Program
     {
         List<int> numbers = new List<int>();
 
+        Console.WriteLine("Enter a list of numbers, type 0 when finished.");
+
         int userNumber = -1;
 
         while (userNumber != 0)
         {
-            Console.Write(" Enter a number. ");
+            Console.Write("Enter a number: ");
             userNumber = int.Parse(Console.ReadLine());
 
-            if (userNumber != 0)
-            {
-                numbers.Add(userNumber);
-            }
+            
+            numbers.Add(userNumber);
         }
 
         int sum = 0;
@@ -33,13 +33,13 @@ class Program
             }
         }
 
-        double average = (double)sum / numbers.Count;
+        float average = ((float)sum) / numbers.Count;
 
         Console.WriteLine($"The sum is: {sum}");
         Console.WriteLine($"The average is: {average}");
         Console.WriteLine($"The largest number is: {max}");
 
-        // Stretch 1: Smallest positive number
+        // Stretch challenge 1: smallest positive number
         int smallestPositive = int.MaxValue;
         bool foundPositive = false;
 
@@ -57,7 +57,6 @@ class Program
             Console.WriteLine($"The smallest positive number is: {smallestPositive}");
         }
 
-        // Stretch 2: Sort list
         numbers.Sort();
 
         Console.WriteLine("The sorted list is:");
